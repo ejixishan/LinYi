@@ -1,0 +1,21 @@
+{
+  "format": "KernelSU module",
+  "elf": [
+    {
+      "path": "bin/arm64-v8a/volume_music_daemon",
+      "elf_class": "ELF64",
+      "machine": 183,
+      "static": true,
+      "bytes": 57456,
+      "sha256": "2349fde5abbdd0044103fac423241193005f8d8028240cd0d994f987e6771127"
+    },
+    {
+      "path": "bin/armeabi-v7a/volume_music_daemon",
+      "elf_class": "ELF32",
+      "machine": 40,
+      "static": true,
+      "bytes": 50080,
+      "sha256": "325ec1e72b4745558344ea5ad4a7bd3faccafb3051476bc2647e3c85f411793e"
+    }
+  ]
+}
